@@ -20,3 +20,5 @@ footer{background:#122e26;color:#e8eee8;padding:54px 0 24px}.foot-grid{display:g
 
 /* Italian / English language selector */
 .language-switch{display:inline-flex;align-items:center;gap:7px;white-space:nowrap;font-size:12px;font-weight:750;letter-spacing:.08em;color:var(--green);border:1px solid var(--line);padding:8px 11px;border-radius:2px}.language-switch a{color:inherit;opacity:.58}.language-switch a.active{opacity:1;color:var(--rust)}.language-switch span{color:#b7b0a3}
+
+@media(max-width:560px){.nav{gap:8px}.brand{gap:8px}.brand strong{font-size:13px}.brand small{font-size:8px}.mark{width:36px;height:36px;font-size:20px}.language-switch{padding:6px 7px;font-size:10px}.nav-cta{padding:9px 10px;font-size:11px}}
